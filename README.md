@@ -2,6 +2,10 @@
 
 Kroma is a lightweight, object-oriented GUI framework built on top of Tkinter, designed to simplify the creation of graphical user interfaces in Python. It provides an intuitive API for building windows, managing widgets, and handling events efficiently.
 
+## Showcase
+
+![The sample login window from Source/application.py, built with Kroma](docs/media/showcase-login.webp)
+
 ## Features
 - **Simplified Window & Widget Management** – Easily create and manage GUI components.
 - **Predefined Color & Alignment Options** – Enhance UI customization with built-in styles.
